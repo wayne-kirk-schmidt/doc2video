@@ -59,4 +59,43 @@ For a voiced clip from existing audio, substitute `--audio /path/to/recording.wa
 
 ## GitHub
 
-This source ZIP is laid out for a repository named `doc2video`. Extract it and upload the files and folders at the top level to the repository root, including the hidden `.github` directory and `.gitignore` file. The workflow under `.github/workflows/` runs the CPU and fixture checks. The setup script fetches the weights, worker and upstream modules separately. See [dependencies and provenance](docs/DEPENDENCIES.md).
+This source ZIP is laid out for a repository named `doc2video`. 
+Extract it and upload the files and folders at the top level to the repository root, including the hidden `.github` directory and `.gitignore` file. 
+The workflow under `.github/workflows/` runs the CPU and fixture checks. 
+The setup script fetches the weights, worker and upstream modules separately. 
+See [dependencies and provenance](docs/DEPENDENCIES.md).
+
+License
+=======
+
+Copyright 2026 
+
+* Wayne Kirk Schmidt (wayne.kirk.schmidt@gmail.com)
+
+Licensed under the Apache 2.0 License (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    license-name   Apache 2.0 
+    license-url    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Application: [Apache 2.0](LICENSE). Third-party libraries and downloaded models retain their own licenses; 
+verify individual model terms before redistribution or commercial use. Models and media are not bundled. 
+
+See [third-party notes](THIRD_PARTY.md).
+
+Support
+=======
+
+Feel free to e-mail me with issues to: 
+
++   wayne.kirk.schmidt@gmail.com
++   [LinkedIn](https://www.linkedin.com/in/waynekirkschmidt)
+
+I will provide "best effort" fixes and extend the scripts.
