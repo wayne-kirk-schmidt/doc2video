@@ -1,5 +1,7 @@
 # doc2video v0.7.0
 
+<img src="assets/doc2video-logo.jpg" alt="doc2video logo showing a document turning into a video" width="600">
+
 A local Apple Silicon workflow for turning your authorized voice and face reference into reusable speaking clips. The original document-to-presentation pipeline is available alongside the new face-only command.
 
 ## Start here
