@@ -1,0 +1,1191 @@
+{
+  "schema": "doc2video.readings/1",
+  "languages": {
+    "en": {
+      "name": "English",
+      "dialect": "General American",
+      "espeak_voice": "en-us",
+      "qwen_language": "english",
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "en-01",
+          "role": "reference",
+          "target": "Stops, nasals, clusters",
+          "text": "Pick the blue bag up from the back steps. Tom can bring it down when the bell rings.",
+          "anchors": [
+            "Pick",
+            "blue",
+            "bag",
+            "steps",
+            "Tom",
+            "bring"
+          ]
+        },
+        {
+          "id": "en-02",
+          "role": "reference",
+          "target": "Dental and postalveolar fricatives",
+          "text": "These three thin sheets are for the shop. She found a measure of fresh sugar near the shelf.",
+          "anchors": [
+            "These",
+            "three",
+            "sheets",
+            "measure",
+            "fresh"
+          ]
+        },
+        {
+          "id": "en-03",
+          "role": "reference",
+          "target": "Voicing, labiodentals, sibilants",
+          "text": "Five visitors saw six zebras. We saved a few seats beside the zoo gate.",
+          "anchors": [
+            "Five",
+            "visitors",
+            "six",
+            "zebras"
+          ]
+        },
+        {
+          "id": "en-04",
+          "role": "reference",
+          "target": "Affricates and approximants",
+          "text": "June chose yellow chairs. Ray will carry the little box while we wait.",
+          "anchors": [
+            "June",
+            "chose",
+            "yellow",
+            "Ray",
+            "little"
+          ]
+        },
+        {
+          "id": "en-05",
+          "role": "reference",
+          "target": "Front vowels",
+          "text": "Please sit here and read the red label. Pat left a map and a pen on the desk.",
+          "anchors": [
+            "sit",
+            "read",
+            "red",
+            "Pat",
+            "map",
+            "pen"
+          ]
+        },
+        {
+          "id": "en-06",
+          "role": "reference",
+          "target": "Back, central, and r-colored vowels",
+          "text": "Put the book by the blue cup. Dad saw a dog near the park, and her bird was there too.",
+          "anchors": [
+            "book",
+            "blue",
+            "cup",
+            "Dad",
+            "park",
+            "bird"
+          ]
+        },
+        {
+          "id": "en-07",
+          "role": "reference",
+          "target": "Diphthongs and rhotic endings",
+          "text": "On a bright day, the boy found a brown coat by the road.",
+          "anchors": [
+            "bright",
+            "day",
+            "boy",
+            "brown",
+            "coat"
+          ]
+        },
+        {
+          "id": "en-08",
+          "role": "reference",
+          "target": "Reduced syllables, stress, connected speech",
+          "text": "Could you give me a minute? I can record the message before we leave. Please keep a record of it.",
+          "anchors": [
+            "Could",
+            "minute",
+            "record"
+          ]
+        },
+        {
+          "id": "en-09",
+          "role": "reference",
+          "target": "Questions, emphasis, sentence endings",
+          "text": "Did you say Thursday? I said Tuesday. If the rain stops, we can go after lunch.",
+          "anchors": [
+            "Thursday",
+            "Tuesday",
+            "lunch"
+          ]
+        },
+        {
+          "id": "en-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "We took the early train and shared a quiet breakfast by the river.",
+          "anchors": [
+            "breakfast",
+            "river"
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "name": "Japanese",
+      "dialect": "Standard Tokyo Japanese",
+      "espeak_voice": "ja",
+      "qwen_language": "japanese",
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "ja-01",
+          "role": "reference",
+          "target": "Core vowels and common morae",
+          "text": "朝、駅の前で赤い花を買いました。海の近くまで歩きます。",
+          "anchors": [
+            "朝",
+            "駅",
+            "赤い",
+            "海"
+          ]
+        },
+        {
+          "id": "ja-02",
+          "role": "reference",
+          "target": "Voiced and unvoiced consonants",
+          "text": "窓のそばに小さな箱があります。箱の中には、紙と古い地図が入っています。",
+          "anchors": [
+            "窓",
+            "箱",
+            "紙",
+            "地図"
+          ]
+        },
+        {
+          "id": "ja-03",
+          "role": "reference",
+          "target": "Long vowels",
+          "text": "おばさんとおばあさんは、ビルの近くでビールを飲みました。",
+          "anchors": [
+            "おばさん",
+            "おばあさん",
+            "ビル",
+            "ビール"
+          ]
+        },
+        {
+          "id": "ja-04",
+          "role": "reference",
+          "target": "Geminate consonants",
+          "text": "切手を買ってから、坂を上りました。サッカーの試合にも行きます。",
+          "anchors": [
+            "切手",
+            "買って",
+            "サッカー"
+          ]
+        },
+        {
+          "id": "ja-05",
+          "role": "reference",
+          "target": "Moraic nasal in varied environments",
+          "text": "新聞を買って、公園のベンチで読みました。みんなで散歩します。",
+          "anchors": [
+            "新聞",
+            "公園",
+            "ベンチ",
+            "散歩"
+          ]
+        },
+        {
+          "id": "ja-06",
+          "role": "reference",
+          "target": "Palatalized and affricated morae",
+          "text": "今日は教室で写真を見ます。昼はお茶を飲んで、友だちと話します。",
+          "anchors": [
+            "今日",
+            "教室",
+            "写真",
+            "お茶"
+          ]
+        },
+        {
+          "id": "ja-07",
+          "role": "reference",
+          "target": "Sibilants and high-vowel devoicing contexts",
+          "text": "靴を脱いでください。明日も好きな本を少し読みます。",
+          "anchors": [
+            "靴",
+            "明日",
+            "好き",
+            "少し"
+          ]
+        },
+        {
+          "id": "ja-08",
+          "role": "reference",
+          "target": "Pitch-accent contrasts in context",
+          "text": "雨が降ってきました。飴を口に入れて、橋を渡りました。昼には箸を使います。",
+          "anchors": [
+            "雨",
+            "飴",
+            "橋",
+            "箸"
+          ]
+        },
+        {
+          "id": "ja-09",
+          "role": "reference",
+          "target": "Loanword sounds and questions",
+          "text": "カフェでコーヒーを飲みますか。それとも、パーティーでジュースを飲みますか。",
+          "anchors": [
+            "カフェ",
+            "コーヒー",
+            "パーティー",
+            "ジュース"
+          ]
+        },
+        {
+          "id": "ja-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "帰り道で、となりの店からいいにおいがしました。",
+          "anchors": [
+            "帰り道",
+            "となり"
+          ]
+        }
+      ]
+    },
+    "de": {
+      "name": "German",
+      "dialect": "Standard German, Germany",
+      "espeak_voice": "de",
+      "qwen_language": "german",
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "de-01",
+          "role": "reference",
+          "target": "Vowel length contrasts",
+          "text": "Die Stadt liegt am Fluss. Wir kamen früh an, damit genug Zeit zum Essen blieb.",
+          "anchors": [
+            "Stadt",
+            "Fluss",
+            "kamen",
+            "früh",
+            "blieb"
+          ]
+        },
+        {
+          "id": "de-02",
+          "role": "reference",
+          "target": "Front rounded vowels",
+          "text": "Fünf Brüder hören schöne Musik. Sie möchten später grüne Äpfel kaufen.",
+          "anchors": [
+            "Fünf",
+            "Brüder",
+            "hören",
+            "schöne",
+            "grüne"
+          ]
+        },
+        {
+          "id": "de-03",
+          "role": "reference",
+          "target": "Unrounded vowels and diphthongs",
+          "text": "Mein Freund kauft ein neues Haus. Drei Leute warten draußen.",
+          "anchors": [
+            "Mein",
+            "Freund",
+            "kauft",
+            "Haus",
+            "Leute"
+          ]
+        },
+        {
+          "id": "de-04",
+          "role": "reference",
+          "target": "Ich-Laut and Ach-Laut",
+          "text": "Ich rieche frisches Brot. Nach acht Uhr mache ich noch das Licht aus.",
+          "anchors": [
+            "Ich",
+            "rieche",
+            "Nach",
+            "acht",
+            "Licht"
+          ]
+        },
+        {
+          "id": "de-05",
+          "role": "reference",
+          "target": "Affricates and fricatives",
+          "text": "Zwei Pferde stehen am Zaun. Zwischen den Pflanzen liegt ein Pfirsich.",
+          "anchors": [
+            "Zwei",
+            "Pferde",
+            "Zwischen",
+            "Pflanzen",
+            "Pfirsich"
+          ]
+        },
+        {
+          "id": "de-06",
+          "role": "reference",
+          "target": "Sibilants, voicing, and clusters",
+          "text": "Die Sonne scheint. Wir sprechen später über den Stein vor der Garage.",
+          "anchors": [
+            "Sonne",
+            "scheint",
+            "sprechen",
+            "Stein",
+            "Garage"
+          ]
+        },
+        {
+          "id": "de-07",
+          "role": "reference",
+          "target": "Final devoicing and voiced onsets",
+          "text": "Der Hund läuft zum Korb. Die Hunde bleiben neben den Körben stehen.",
+          "anchors": [
+            "Hund",
+            "Korb",
+            "Hunde",
+            "Körben"
+          ]
+        },
+        {
+          "id": "de-08",
+          "role": "reference",
+          "target": "Rhotics, schwa, and word-initial vowel",
+          "text": "Rote Rosen wachsen im Garten. Am Abend öffnen wir das Fenster.",
+          "anchors": [
+            "Rote",
+            "Rosen",
+            "Garten",
+            "Abend",
+            "öffnen"
+          ]
+        },
+        {
+          "id": "de-09",
+          "role": "reference",
+          "target": "Stress and a question",
+          "text": "Hast du die Tür zugemacht? Ich habe den Schlüssel draußen auf dem Tisch gesehen.",
+          "anchors": [
+            "Tür",
+            "Schlüssel",
+            "draußen"
+          ]
+        },
+        {
+          "id": "de-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "Am nächsten Morgen holten wir frische Brötchen und gingen zu Fuß nach Hause.",
+          "anchors": [
+            "Brötchen",
+            "Fuß"
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "name": "Russian",
+      "dialect": "Standard Russian",
+      "espeak_voice": "ru",
+      "qwen_language": "russian",
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "ru-01",
+          "role": "reference",
+          "target": "Hard versus soft sonorants",
+          "text": "Угол комнаты был тёмный. Уголь лежал у двери. Где был кон, а где конь?",
+          "anchors": [
+            "Угол",
+            "Уголь",
+            "кон",
+            "конь"
+          ]
+        },
+        {
+          "id": "ru-02",
+          "role": "reference",
+          "target": "Hard versus soft obstruents",
+          "text": "Лук лежал на столе. Люк был открыт. Брат взял банку и поставил её на полку.",
+          "anchors": [
+            "Лук",
+            "Люк",
+            "Брат",
+            "банку"
+          ]
+        },
+        {
+          "id": "ru-03",
+          "role": "reference",
+          "target": "Vowels and palatalization cues",
+          "text": "Мила мыла руки. Потом она села рядом и выпила воды.",
+          "anchors": [
+            "Мила",
+            "мыла",
+            "села",
+            "воды"
+          ]
+        },
+        {
+          "id": "ru-04",
+          "role": "reference",
+          "target": "Hushing and affricate contrasts",
+          "text": "Шёл дождь. Жук спрятался в траве. На площади щенок увидел цаплю.",
+          "anchors": [
+            "Шёл",
+            "Жук",
+            "площади",
+            "щенок",
+            "цаплю"
+          ]
+        },
+        {
+          "id": "ru-05",
+          "role": "reference",
+          "target": "Velars and clusters",
+          "text": "Хлеб лежит на кухне. Гриша крепко держит кружку. Вдруг в дверь постучали.",
+          "anchors": [
+            "Хлеб",
+            "кухне",
+            "Гриша",
+            "крепко",
+            "Вдруг"
+          ]
+        },
+        {
+          "id": "ru-06",
+          "role": "reference",
+          "target": "Voicing and word endings",
+          "text": "Сад был тихий. Из сада вышел сторож. Пруд замёрз, а у пруда ещё лежал снег.",
+          "anchors": [
+            "Сад",
+            "сада",
+            "Пруд",
+            "пруда"
+          ]
+        },
+        {
+          "id": "ru-07",
+          "role": "reference",
+          "target": "Stress and reduction",
+          "text": "Мы купили муку и испекли хлеб. Долгая дорога была для нас настоящей мукой.",
+          "anchors": [
+            "муку",
+            "дорога",
+            "мукой"
+          ]
+        },
+        {
+          "id": "ru-08",
+          "role": "reference",
+          "target": "Glides and rhythm",
+          "text": "Я жду свою семью у подъезда. Они приедут в пятницу, если поезд не опоздает.",
+          "anchors": [
+            "Я",
+            "свою",
+            "семью",
+            "подъезда"
+          ]
+        },
+        {
+          "id": "ru-09",
+          "role": "reference",
+          "target": "Questions and focus",
+          "text": "Ты правда придёшь завтра? Да, завтра, а не сегодня. Я позвоню тебе вечером.",
+          "anchors": [
+            "завтра",
+            "сегодня",
+            "позвоню"
+          ]
+        },
+        {
+          "id": "ru-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "После обеда мы нашли старый мост и долго смотрели на реку.",
+          "anchors": [
+            "мост",
+            "реку"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "name": "Spanish",
+      "dialect": "Central Peninsular Spanish, with distinción and yeísmo",
+      "espeak_voice": "es",
+      "qwen_language": "spanish",
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "es-01",
+          "role": "reference",
+          "target": "Five vowel qualities",
+          "text": "Ana come uvas y bebe agua. Luego abre el libro y escribe una nota.",
+          "anchors": [
+            "Ana",
+            "come",
+            "uvas",
+            "bebe",
+            "libro"
+          ]
+        },
+        {
+          "id": "es-02",
+          "role": "reference",
+          "target": "Stops and intervocalic contexts",
+          "text": "Pablo puso dos vasos y una copa grande sobre la mesa de madera.",
+          "anchors": [
+            "Pablo",
+            "puso",
+            "dos",
+            "vasos",
+            "copa",
+            "grande"
+          ]
+        },
+        {
+          "id": "es-03",
+          "role": "reference",
+          "target": "Distinción and sibilants",
+          "text": "Celia compró una taza azul. En la plaza se oye el sonido de los pasos.",
+          "anchors": [
+            "Celia",
+            "taza",
+            "azul",
+            "plaza",
+            "sonido"
+          ]
+        },
+        {
+          "id": "es-04",
+          "role": "reference",
+          "target": "Tap and trill",
+          "text": "El perro corre detrás del carro. Pero el loro se queda en su sitio.",
+          "anchors": [
+            "perro",
+            "corre",
+            "carro",
+            "Pero",
+            "loro"
+          ]
+        },
+        {
+          "id": "es-05",
+          "role": "reference",
+          "target": "Palatals and ch",
+          "text": "El niño llevó la llave. Ayer una chica llegó con un pañuelo amarillo.",
+          "anchors": [
+            "niño",
+            "llave",
+            "Ayer",
+            "chica",
+            "pañuelo"
+          ]
+        },
+        {
+          "id": "es-06",
+          "role": "reference",
+          "target": "Velar frication and consonant clusters",
+          "text": "Jorge gira a la izquierda junto al jardín. Cristina trae fruta fresca.",
+          "anchors": [
+            "Jorge",
+            "gira",
+            "jardín",
+            "Cristina",
+            "fruta"
+          ]
+        },
+        {
+          "id": "es-07",
+          "role": "reference",
+          "target": "Diphthongs and hiatus",
+          "text": "Hoy quiero ir al puerto. Mi tía toma café junto al río, cerca del teatro.",
+          "anchors": [
+            "Hoy",
+            "quiero",
+            "puerto",
+            "tía",
+            "río",
+            "teatro"
+          ]
+        },
+        {
+          "id": "es-08",
+          "role": "reference",
+          "target": "Lexical stress",
+          "text": "El público aplaudió. Yo publico una nota hoy. Isabel publicó otra ayer.",
+          "anchors": [
+            "público",
+            "publico",
+            "publicó"
+          ]
+        },
+        {
+          "id": "es-09",
+          "role": "reference",
+          "target": "Sentence rhythm and questions",
+          "text": "¿Vienes el jueves o el viernes? El jueves, si termino el trabajo a tiempo.",
+          "anchors": [
+            "jueves",
+            "viernes",
+            "trabajo"
+          ]
+        },
+        {
+          "id": "es-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "Cruzamos el puente despacio y vimos cómo cambiaba la luz sobre el agua.",
+          "anchors": [
+            "puente",
+            "luz"
+          ]
+        }
+      ]
+    },
+    "fr": {
+      "name": "French",
+      "dialect": "Standard metropolitan French",
+      "espeak_voice": "fr",
+      "qwen_language": "french",
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "fr-01",
+          "role": "reference",
+          "target": "Front oral vowels and glides",
+          "text": "Tu as vu la lune ? Julie lui prête un livre et lui montre le chemin.",
+          "anchors": [
+            "Tu",
+            "vu",
+            "lune",
+            "lui",
+            "livre"
+          ]
+        },
+        {
+          "id": "fr-02",
+          "role": "reference",
+          "target": "Front rounded contrasts",
+          "text": "Deux jeunes sœurs veulent peu de beurre. Leur père prépare le repas.",
+          "anchors": [
+            "Deux",
+            "jeunes",
+            "sœurs",
+            "peu",
+            "beurre"
+          ]
+        },
+        {
+          "id": "fr-03",
+          "role": "reference",
+          "target": "Back vowels and vowel openings",
+          "text": "Paul pose le bol près de la porte. Il faut du chocolat chaud pour tout le monde.",
+          "anchors": [
+            "pose",
+            "bol",
+            "porte",
+            "faut",
+            "chaud",
+            "tout"
+          ]
+        },
+        {
+          "id": "fr-04",
+          "role": "reference",
+          "target": "Nasal vowels",
+          "text": "Un enfant prend son pain blanc. Il attend longtemps sur le banc, devant la maison.",
+          "anchors": [
+            "Un",
+            "enfant",
+            "son",
+            "pain",
+            "blanc",
+            "maison"
+          ]
+        },
+        {
+          "id": "fr-05",
+          "role": "reference",
+          "target": "Voicing and sibilants",
+          "text": "Ces six chaises sont chez Zoé. Elle choisit une jolie veste beige.",
+          "anchors": [
+            "six",
+            "chaises",
+            "chez",
+            "Zoé",
+            "jolie",
+            "beige"
+          ]
+        },
+        {
+          "id": "fr-06",
+          "role": "reference",
+          "target": "Stops, nasals, rhotics, clusters",
+          "text": "Marc prend le train avec sa grande sœur. Ils gagnent la gare à pied.",
+          "anchors": [
+            "Marc",
+            "prend",
+            "train",
+            "grande",
+            "gagnent"
+          ]
+        },
+        {
+          "id": "fr-07",
+          "role": "reference",
+          "target": "Liaison and boundaries",
+          "text": "Les amis arrivent à huit heures. Ils ont apporté des oranges et un petit sac.",
+          "anchors": [
+            "Les amis",
+            "huit heures",
+            "Ils ont",
+            "des oranges"
+          ]
+        },
+        {
+          "id": "fr-08",
+          "role": "reference",
+          "target": "Schwa and connected speech",
+          "text": "Je te le donne demain, si tu veux. On peut se retrouver devant la gare.",
+          "anchors": [
+            "Je te le",
+            "demain",
+            "retrouver"
+          ]
+        },
+        {
+          "id": "fr-09",
+          "role": "reference",
+          "target": "Questions and emphatic phrasing",
+          "text": "Vous venez ce soir ? Oui, ce soir. Demain matin, je travaille.",
+          "anchors": [
+            "ce soir",
+            "Demain matin",
+            "travaille"
+          ]
+        },
+        {
+          "id": "fr-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "Après la pluie, nous avons marché jusqu’au marché et choisi des fleurs.",
+          "anchors": [
+            "pluie",
+            "marché",
+            "fleurs"
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "name": "Mandarin Chinese",
+      "dialect": "Standard Mandarin (Putonghua), simplified characters",
+      "espeak_voice": "cmn",
+      "qwen_language": "chinese",
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "zh-01",
+          "role": "reference",
+          "target": "Lexical tone contrasts",
+          "text": "妈妈牵着马去买麻布。妹妹问：“那是你的马吗？”",
+          "anchors": [
+            "妈",
+            "马",
+            "麻",
+            "吗"
+          ]
+        },
+        {
+          "id": "zh-02",
+          "role": "reference",
+          "target": "Initial aspiration, bilabial and dental",
+          "text": "爸爸把白布铺平。弟弟提着袋子去倒水。",
+          "anchors": [
+            "爸爸",
+            "铺",
+            "弟弟",
+            "提"
+          ]
+        },
+        {
+          "id": "zh-03",
+          "role": "reference",
+          "target": "Velar aspiration and frication",
+          "text": "哥哥打开柜子，看看里面的盒子，然后喝了一口水。",
+          "anchors": [
+            "哥哥",
+            "开",
+            "看",
+            "盒子",
+            "喝"
+          ]
+        },
+        {
+          "id": "zh-04",
+          "role": "reference",
+          "target": "Alveolar, retroflex, and palatal initials",
+          "text": "小赵骑车去菜市场。姐姐先买菜，再买新鲜的橘子。",
+          "anchors": [
+            "赵",
+            "骑",
+            "车",
+            "菜",
+            "姐姐",
+            "新鲜",
+            "橘子"
+          ]
+        },
+        {
+          "id": "zh-05",
+          "role": "reference",
+          "target": "Front rounding and glides",
+          "text": "雨停了，女儿穿着绿色的雨衣，约朋友一起去公园。",
+          "anchors": [
+            "雨",
+            "女儿",
+            "绿色",
+            "约",
+            "公园"
+          ]
+        },
+        {
+          "id": "zh-06",
+          "role": "reference",
+          "target": "Nasal finals and rounded rhymes",
+          "text": "门前有一条小路。风吹过树林，远处传来钟声。",
+          "anchors": [
+            "门",
+            "前",
+            "风",
+            "林",
+            "钟声"
+          ]
+        },
+        {
+          "id": "zh-07",
+          "role": "reference",
+          "target": "Tone sandhi, neutral tone",
+          "text": "你好！我也想买水果。这个地方一点儿也不远。",
+          "anchors": [
+            "你好",
+            "我也想",
+            "这个",
+            "一点儿",
+            "不远"
+          ]
+        },
+        {
+          "id": "zh-08",
+          "role": "reference",
+          "target": "Erhua and rhymes in context",
+          "text": "那边有个小摊儿。你想在这儿坐一会儿，还是回家？",
+          "anchors": [
+            "摊儿",
+            "这儿",
+            "会儿"
+          ]
+        },
+        {
+          "id": "zh-09",
+          "role": "reference",
+          "target": "Question and focused contrast",
+          "text": "你说的是今天还是明天？我说明天上午，不是今天晚上。",
+          "anchors": [
+            "今天",
+            "明天",
+            "上午",
+            "晚上"
+          ]
+        },
+        {
+          "id": "zh-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "天亮以后，我们沿着河边散步，听见有人在远处唱歌。",
+          "anchors": [
+            "河边",
+            "唱歌"
+          ]
+        }
+      ]
+    },
+    "da": {
+      "name": "Danish",
+      "dialect": "Standard Danish, Copenhagen-oriented",
+      "espeak_voice": "da",
+      "qwen_language": null,
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "da-01",
+          "role": "reference",
+          "target": "Front and rounded vowels",
+          "text": "Vi spiser fisk og drikker te. Syv nye cykler står ved den røde dør.",
+          "anchors": [
+            "fisk",
+            "te",
+            "syv",
+            "cykler",
+            "røde",
+            "dør"
+          ]
+        },
+        {
+          "id": "da-02",
+          "role": "reference",
+          "target": "Vowel qualities and quantity",
+          "text": "Hun læser en bog ved bordet. I går lagde hun en bred hat og et kort på stolen.",
+          "anchors": [
+            "læser",
+            "bog",
+            "bordet",
+            "bred",
+            "hat",
+            "kort"
+          ]
+        },
+        {
+          "id": "da-03",
+          "role": "reference",
+          "target": "Back vowels and glides",
+          "text": "Vi går over broen, ser ud mod havet og sejler hjem, når solen går ned.",
+          "anchors": [
+            "går",
+            "broen",
+            "ud",
+            "havet",
+            "sejler"
+          ]
+        },
+        {
+          "id": "da-04",
+          "role": "reference",
+          "target": "Stød contrasts in context, dialect dependent",
+          "text": "Hunden er venlig. Hun kom sammen med sin ven. Ved døren stod en mand, og længere væk stod to mænd.",
+          "anchors": [
+            "Hunden",
+            "Hun",
+            "ven",
+            "mand",
+            "mænd"
+          ]
+        },
+        {
+          "id": "da-05",
+          "role": "reference",
+          "target": "Soft d and reduced syllables",
+          "text": "Den glade pige køber mad og tager et stykke brød med hjem.",
+          "anchors": [
+            "glade",
+            "mad",
+            "brød"
+          ]
+        },
+        {
+          "id": "da-06",
+          "role": "reference",
+          "target": "Stops and fricatives",
+          "text": "Peter pakker tasken, tænder for lyset og finder sin jakke. Kirsten står ved trappen.",
+          "anchors": [
+            "Peter",
+            "pakker",
+            "tasken",
+            "tænder",
+            "jakke",
+            "Kirsten",
+            "trappen"
+          ]
+        },
+        {
+          "id": "da-07",
+          "role": "reference",
+          "target": "Nasals and clusters",
+          "text": "En ung dreng sang en sang, mens børnene sprang over en stor sten.",
+          "anchors": [
+            "ung",
+            "dreng",
+            "sang",
+            "sprang",
+            "sten"
+          ]
+        },
+        {
+          "id": "da-08",
+          "role": "reference",
+          "target": "R coloring, schwa, connected speech",
+          "text": "Jeg tror, at det regner i morgen. Vil du hente kaffen, før vi går?",
+          "anchors": [
+            "tror",
+            "regner",
+            "morgen",
+            "kaffen",
+            "før"
+          ]
+        },
+        {
+          "id": "da-09",
+          "role": "reference",
+          "target": "Question and contrast",
+          "text": "Kommer du på torsdag? Nej, jeg kommer på fredag, lidt før middag.",
+          "anchors": [
+            "torsdag",
+            "fredag",
+            "middag"
+          ]
+        },
+        {
+          "id": "da-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "Efter frokost gik vi ned til vandet og så bådene komme ind.",
+          "anchors": [
+            "frokost",
+            "vandet",
+            "bådene"
+          ]
+        }
+      ]
+    },
+    "ko": {
+      "name": "Korean",
+      "dialect": "Contemporary standard Seoul Korean",
+      "espeak_voice": "ko",
+      "qwen_language": "korean",
+      "review_status": "draft; fluent speaker review and acoustic validation pending",
+      "lines": [
+        {
+          "id": "ko-01",
+          "role": "reference",
+          "target": "Plain, tense, and aspirated bilabial stops",
+          "text": "밤에 빵을 사러 갔어요. 파를 넣은 국도 먹었어요.",
+          "anchors": [
+            "밤",
+            "빵",
+            "파"
+          ]
+        },
+        {
+          "id": "ko-02",
+          "role": "reference",
+          "target": "Plain, tense, and aspirated coronal stops",
+          "text": "달이 뜨면 딸과 산책해요. 탁자 위에는 따뜻한 차가 있어요.",
+          "anchors": [
+            "달",
+            "딸",
+            "탁자",
+            "따뜻한"
+          ]
+        },
+        {
+          "id": "ko-03",
+          "role": "reference",
+          "target": "Plain, tense, and aspirated velar stops",
+          "text": "가방 옆에 까만 컵이 있어요. 콩을 넣은 밥을 먹어요.",
+          "anchors": [
+            "가방",
+            "까만",
+            "컵",
+            "콩"
+          ]
+        },
+        {
+          "id": "ko-04",
+          "role": "reference",
+          "target": "Affricates and sibilants",
+          "text": "자전거를 타고 찬 바람을 맞았어요. 쌀을 사고 작은 접시도 샀어요.",
+          "anchors": [
+            "자전거",
+            "찬",
+            "쌀",
+            "접시"
+          ]
+        },
+        {
+          "id": "ko-05",
+          "role": "reference",
+          "target": "Core vowels, glides, vowel merger contexts",
+          "text": "아이와 함께 우유와 사과를 먹어요. 예쁜 새가 나무 위에 있어요.",
+          "anchors": [
+            "아이",
+            "우유",
+            "사과",
+            "예쁜",
+            "새",
+            "위에"
+          ]
+        },
+        {
+          "id": "ko-06",
+          "role": "reference",
+          "target": "Final consonants and liaison",
+          "text": "낮에는 꽃을 보고 밤에는 책을 읽어요. 옷이 젖어서 갈아입었어요.",
+          "anchors": [
+            "낮에는",
+            "꽃을",
+            "밤에는",
+            "책을",
+            "옷이"
+          ]
+        },
+        {
+          "id": "ko-07",
+          "role": "reference",
+          "target": "Nasal assimilation and liquid contexts",
+          "text": "국물은 뜨거워요. 신라의 옛길을 따라 천천히 걸어요.",
+          "anchors": [
+            "국물은",
+            "신라의",
+            "옛길을"
+          ]
+        },
+        {
+          "id": "ko-08",
+          "role": "reference",
+          "target": "Aspiration and other connected-speech changes",
+          "text": "좋다고 말했어요. 같이 가면 길을 찾기 쉬워요.",
+          "anchors": [
+            "좋다고",
+            "같이",
+            "찾기"
+          ]
+        },
+        {
+          "id": "ko-09",
+          "role": "reference",
+          "target": "Polite question and emphasis",
+          "text": "오늘 가요, 아니면 내일 가요? 저는 오늘 말고 내일 가고 싶어요.",
+          "anchors": [
+            "오늘",
+            "내일",
+            "싶어요"
+          ]
+        },
+        {
+          "id": "ko-10",
+          "role": "holdout",
+          "target": "Held-out audition",
+          "text": "아침에 창문을 열었더니 바람이 불고 새들이 노래했어요.",
+          "anchors": [
+            "창문을",
+            "바람이",
+            "노래했어요"
+          ]
+        }
+      ]
+    }
+  }
+}

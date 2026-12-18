@@ -1,0 +1,7 @@
+# Extend a locally built and tested upstream InfiniteTalk environment.
+# It must contain /opt/InfiniteTalk, compatible Python/CUDA/FFmpeg and dependencies.
+ARG AVATAR_BASE
+FROM ${AVATAR_BASE}
+COPY workers/avatar_worker.py /opt/workers/avatar_worker.py
+ENV HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_HOME=/job/hf
+ENTRYPOINT []

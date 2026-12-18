@@ -1,0 +1,1 @@
+{"id":"avatar-001","operation":"avatar","profile":"wayne-v1","audio":"jobs/voice-001/output.wav","wan":"wan-base","wav2vec":"wav2vec-base","weights":"infinitetalk/single/infinitetalk.safetensors","gpu":true}

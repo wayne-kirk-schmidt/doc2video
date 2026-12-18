@@ -1,0 +1,1 @@
+{"id":"train-001","operation":"train","profile":"wayne-v1","model":"qwen-base-06b","tokenizer":"qwen-tokenizer","dataset":"utterances/train.json","gpu":true,"batch_size":1,"epochs":3,"learning_rate":0.00002}

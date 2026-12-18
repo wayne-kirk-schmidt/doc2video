@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc2video-foundation"
+version = "0.1.0"
+description = "A local-first presentation compiler with a portable intermediate representation"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+formats = ["python-docx", "python-pptx", "pymupdf"]
+video = ["Pillow"]
+
+[project.scripts]
+doc2video = "doc2video.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["doc2video*"]

@@ -1,0 +1,6 @@
+FROM docker.io/library/python:3.12-slim
+ARG QWEN_REF
+RUN apt-get update && apt-get install -y --no-install-recommends git ffmpeg libsndfile1 sox ca-certificates && rm -rf /var/lib/apt/lists/*
+RUN test -n "$QWEN_REF" && git clone https://github.com/QwenLM/Qwen3-TTS.git /opt/Qwen3-TTS && git -C /opt/Qwen3-TTS checkout --detach "$QWEN_REF" && pip install --no-cache-dir /opt/Qwen3-TTS soundfile
+COPY workers/ /opt/workers/
+ENV HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_HOME=/job/hf

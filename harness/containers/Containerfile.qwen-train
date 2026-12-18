@@ -1,0 +1,5 @@
+FROM localhost/doc2video-qwen:0.1
+# Supply a trusted FlashAttention 2 wheel built for this exact Python, Torch,
+# CUDA and architecture combination. Do not install an arbitrary wheel.
+COPY wheels/ /opt/wheels/
+RUN pip install --no-cache-dir /opt/wheels/flash_attn*.whl accelerate tensorboard

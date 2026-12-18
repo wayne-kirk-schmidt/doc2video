@@ -1,0 +1,5 @@
+FROM docker.io/condaforge/miniforge3:latest
+ARG MFA_VERSION=3.3.2
+RUN mamba create -y -p /opt/mfa -c conda-forge "montreal-forced-aligner=${MFA_VERSION}" && mamba clean -a -y
+COPY workers/ /opt/workers/
+ENV PATH=/opt/mfa/bin:$PATH MFA_ROOT_DIR=/job/mfa
